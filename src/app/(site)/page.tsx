@@ -78,65 +78,74 @@ export default async function Home() {
       />
 
       {/* HERO */}
-      <section className="hero on-dark" aria-labelledby="hero-title">
-        <div className="hero__media" aria-hidden="true">
-          <Image
-            src={heroImg}
-            alt=""
-            fill
-            priority
-            placeholder="blur"
-            sizes="100vw"
-            className="hero__img"
-          />
-        </div>
-        <TreeRings className="hero__rings" rings={20} seed={12} cracks={3} />
+  {/* HERO */}
+<section className="hero on-dark" aria-labelledby="hero-title">
+  <div className="hero__media" aria-hidden="true">
+    <Image
+      src={heroImg}
+      alt=""
+      fill
+      priority
+      placeholder="blur"
+      sizes="100vw"
+      className="hero__img"
+    />
+  </div>
 
-        <div className="container hero__main">
-          <div className="hero__copy">
-            <h1 id="hero-title" className="hero__title">
-              <span className="hero__kicker">12th Edition · Nepal Wood International Expo 2027</span>
-              <span className="h-display hero__headline">
-                Where Nepal’s wood industry <em>does business.</em>
-              </span>
-            </h1>
-            <p className="lead hero__lead">
-              Plywood, laminates, machinery, furniture technology and tools. Four days, one
-              venue, the buyers who matter.
-            </p>
-            <ul className="hero__meta" aria-label="Event dates and venue">
-              <li className="hero__meta-date tnum">{event.datesLabel}</li>
-              <li>
-                <Icon name="pin" />
-                {event.venue.name}, {event.venue.city}
-              </li>
-            </ul>
-            <div className="hero__ctas">
-              <Link className="btn btn--copper" href="/exhibitor-registration">
-                Book a stand <Icon name="arrow" className="arrow" />
-              </Link>
-              <Link className="btn btn--ghost" href="/visitor-registration">
-                Register to visit, free
-              </Link>
-            </div>
-          </div>
-        </div>
+  <TreeRings className="hero__rings" rings={20} seed={12} cracks={3} />
 
-        <div className="container">
-          <div className="hero__foot">
-            <dl className="hero__stats">
-              {headlineStats.map((stat) => (
-                <div key={stat.label}>
-                  <dt className="hero__stat-label">{stat.label}</dt>
-                  <dd className="hero__stat-value tnum">
-                    {stat.value.toLocaleString('en-US')}{stat.suffix}
-                  </dd>
-                </div>
-              ))}
-            </dl>
+  <div className="container hero__main">
+    <div className="hero__copy">
+      <h1 id="hero-title" className="hero__title">
+        <span className="hero__kicker">
+          12th Edition · Nepal Wood International Expo 2027
+        </span>
+
+        <span className="h-display hero__headline">
+          Where Nepal’s wood industry <em>does business.</em>
+        </span>
+      </h1>
+
+      <p className="lead hero__lead">
+        Nepal’s definitive platform for Woodworking Machinery, Furniture
+        Hardware, Plywood, Laminates & Raw Materials.
+      </p>
+
+      <ul className="hero__meta" aria-label="Event dates and venue">
+        <li className="hero__meta-date tnum">{event.datesLabel}</li>
+        <li>
+          <Icon name="pin" />
+          {event.venue.name}, {event.venue.city}
+        </li>
+      </ul>
+
+      <div className="hero__ctas">
+        <Link className="btn btn--copper" href="/exhibitor-registration">
+          Book a stand <Icon name="arrow" className="arrow" />
+        </Link>
+
+        <Link className="btn btn--ghost" href="/visitor-registration">
+          Register to visit, free
+        </Link>
+      </div>
+    </div>
+  </div>
+
+  <div className="container">
+    <div className="hero__foot">
+      <dl className="hero__stats">
+        {headlineStats.map((stat) => (
+          <div key={stat.label}>
+            <dt className="hero__stat-label">{stat.label}</dt>
+            <dd className="hero__stat-value tnum">
+              {stat.value.toLocaleString('en-US')}{stat.suffix}
+            </dd>
           </div>
-        </div>
-      </section>
+        ))}
+      </dl>
+    </div>
+  </div>
+</section>
 
       {/* ABOUT */}
       <section className="section section--cream about" aria-labelledby="about-title">
