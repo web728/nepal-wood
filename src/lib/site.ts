@@ -79,19 +79,21 @@ export const organisers = [
   },
 ];
 
+
+
 export const partners = {
-  lanyard: [{ name: 'Action TESA', logo: '/partners/action-tesa.webp', note: 'Trusted interior panel brand' }],
-  concurrent: [{ name: 'Hometex Nepal — Home Textile & Home Decor Exhibition', logo: '/partners/hometex-nepal.webp' }],
+  lanyard: [{ name: 'Action TESA', logo: '/partners/action-tesa.png', note: 'Trusted interior panel brand' }],
+  concurrent: [{ name: 'Hometex Nepal — Home Textile & Home Decor Exhibition', logo: '/partners/concurrent-event.png' }],
   supportedBy: [
-    { name: 'Interior Designers Association of Nepal (IDEA Nepal)', logo: '/partners/idea-nepal.webp' },
+    { name: 'Federation of Community Forestry Users Nepal (FECOFUN)', logo: '/partners/fecofun.png' },
+    { name: 'Federation of Forest Based Industry and Trade Nepal (FenFIT)', logo: '/partners/fenfit-nepal.png' },
+    { name: 'Interior Designers Association of Nepal (IDEA Nepal)', logo: '/partners/idea-nepal.png' },
     { name: 'Nepal Plywood Manufacturers’ Association', logo: '/partners/nepal-plywood-manufacturers-association.webp' },
-    { name: 'Federation of Forest Based Industry and Trade Nepal (FenFIT)', logo: '/partners/fenfit-nepal.webp' },
-    { name: 'Federation of Community Forestry Users Nepal (FECOFUN)', logo: '/partners/fecofun.webp' },
-    { name: 'Wood Technologist Association', logo: '/partners/wood-technologist-association.webp' },
+    { name: 'Wood Technologist Association', logo: '/partners/wood-technologist-association.png' },
   ],
   media: [
     { name: 'Ply Insight', logo: '/partners/ply-insight.webp' },
-    { name: 'Ply World', logo: '/partners/ply-world.webp' },
+    { name: 'Ply World', logo: '/partners/ply-world.png' },
     { name: 'Modern Woodwork', logo: '/partners/modern-woodwork.webp' },
     { name: 'Woodage India.com', logo: '/partners/woodage-india.webp' },
     { name: 'Ply Gazette', logo: '/partners/ply-gazette.webp' },
@@ -130,7 +132,7 @@ export const nav: NavItem[] = [
       {
         label: 'Organisers',
         href: '/about-organizers',
-        desc: 'Futurex and Media Space Solutions',
+        desc: 'Futurex Group and Media Space Solutions',
       },
       {
         label: 'Past Editions',
