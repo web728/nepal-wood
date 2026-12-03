@@ -51,9 +51,7 @@ export default function Footer() {
               <img src="/logo/nepal-wood-expo-logo-color-and-white.png" alt="Nepal Wood International Expo" width={180} height={88} loading="lazy" />
               <p>Nepal’s specialised B2B exhibition for plywood, laminates, woodworking machinery, furniture technology, tools and raw materials.</p>
               <p className="small footer-brand__when">{event.datesLabel} · {event.venue.name}, {event.venue.city}</p>
-              <div className="footer-orgs" aria-label="Organised by">
-                {organisers.map((o) => <span key={o.id}><img src={o.logo} alt={o.name} width={120} height={26} loading="lazy" /></span>)}
-              </div>
+             
             </div>
 
             {cols.map((c) => (

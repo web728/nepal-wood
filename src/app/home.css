@@ -68,6 +68,11 @@
 .about__orgs-label { font: 600 12px/1.2 var(--font-body); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-muted); }
 .about__orgs img { display: block; width: auto; max-width: 150px; height: auto; max-height: 35px; object-fit: contain; }
 .about__orgs .link-arrow { margin-left: auto; font-size: 14px; }
+/* Slightly increase second organiser logo */
+.about__orgs img.about__org-logo--second {
+  transform: scale(1.12);
+  transform-origin: center;
+}
 
 /* COUNTDOWN: its own calm dark band after the About section */
 .cd { position: relative; isolation: isolate; overflow: clip; padding: clamp(64px, 7vw, 104px) 0; background: var(--bark-950); color: var(--cream-100); }

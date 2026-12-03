@@ -159,9 +159,17 @@ export default async function Home() {
             </p>
             <div className="about__orgs" data-fx="3">
               <span className="about__orgs-label">Organised by</span>
-              {organisers.map((org) => (
-                <img key={org.id} src={org.logo} alt={org.name} width={150} height={32} loading="lazy" />
-              ))}
+              {organisers.map((org, index) => (
+  <img
+    key={org.id}
+    src={org.logo}
+    alt={org.name}
+    width={150}
+    height={32}
+    loading="lazy"
+    className={index === 1 ? "about__org-logo--second" : ""}
+  />
+))}
               <Link className="link-arrow" href="/about-show">
                 More about the expo <Icon name="arrow" />
               </Link>
