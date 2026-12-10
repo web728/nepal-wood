@@ -43,7 +43,7 @@ export default function WhyVisit() {
       >
         <Link
           className="btn btn--copper"
-          href="/https://exporegistration.in/nepalwoodexpo-visitor.aspx"
+          href="https://exporegistration.in/nepalwoodexpo-visitor.aspx"
         >
           Get your free QR badge
           <Icon name="arrow" className="arrow" />
@@ -163,7 +163,7 @@ export default function WhyVisit() {
         }
         lead="Register in two minutes, show the QR code at the express entry counter, and walk straight in."
         primary={{
-          href: "/https://exporegistration.in/nepalwoodexpo-visitor.aspx",
+          href: "https://exporegistration.in/nepalwoodexpo-visitor.aspx",
           label: "Register to visit",
         }}
         secondary={{ href: "/faq", label: "Visitor FAQ" }}

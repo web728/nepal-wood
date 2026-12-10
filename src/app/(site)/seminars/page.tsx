@@ -72,7 +72,7 @@ export default function Seminars() {
             >
               <Link
                 className="btn"
-                href="/https://exporegistration.in/nepalwoodexpo-visitor.aspx"
+                href="https://exporegistration.in/nepalwoodexpo-visitor.aspx"
               >
                 Register to get the schedule
                 <Icon name="arrow" className="arrow" />

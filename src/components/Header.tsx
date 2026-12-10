@@ -241,7 +241,7 @@ export default function Header() {
           <div className="nw-header__actions">
             <Link
               className="nw-header__button nw-header__button--outline"
-              href="/https://exporegistration.in/nepalwoodexpo-visitor.aspx"
+              href="https://exporegistration.in/nepalwoodexpo-visitor.aspx"
               onClick={closeAll}
             >
               Register to visit
@@ -323,7 +323,7 @@ export default function Header() {
               </Link>
               <Link
                 className="nw-header__button nw-header__button--outline"
-                href="/https://exporegistration.in/nepalwoodexpo-visitor.aspx"
+                href="https://exporegistration.in/nepalwoodexpo-visitor.aspx"
                 onClick={closeAll}
               >
                 Register to visit, free

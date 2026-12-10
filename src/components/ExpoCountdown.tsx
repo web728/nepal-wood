@@ -97,7 +97,7 @@ export default function ExpoCountdown({ dates, venue }: Props) {
               className="btn btn--copper"
               href={
                 live
-                  ? "/https://exporegistration.in/nepalwoodexpo-visitor.aspx"
+                  ? "https://exporegistration.in/nepalwoodexpo-visitor.aspx"
                   : "/exhibitor-registration"
               }
             >

@@ -25,7 +25,7 @@ export default function LeadSourceTracker() {
     if (!source || !VALID.has(source)) return;
     // Only accept links arriving on their intended registration page.
     const expectedPath = source.endsWith("v")
-      ? "/https://exporegistration.in/nepalwoodexpo-visitor.aspx"
+      ? "https://exporegistration.in/nepalwoodexpo-visitor.aspx"
       : "/exhibitor-registration";
     if (pathname !== expectedPath) return;
     document.cookie = `nw_lead_source=${source}; Path=/; Max-Age=2592000; SameSite=Lax${location.protocol === "https:" ? "; Secure" : ""}`;

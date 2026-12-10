@@ -62,7 +62,7 @@ export default function BrochureForm() {
     const next = {
       exhibiting: { href: "/exhibitor-registration", label: "Book a stand" },
       visiting: {
-        href: "/https://exporegistration.in/nepalwoodexpo-visitor.aspx",
+        href: "https://exporegistration.in/nepalwoodexpo-visitor.aspx",
         label: "Get your free badge",
       },
       sponsoring: { href: "/sponsorship", label: "Sponsorship options" },

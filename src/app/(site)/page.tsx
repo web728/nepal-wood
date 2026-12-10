@@ -135,7 +135,7 @@ export default async function Home() {
 
               <Link
                 className="btn btn--ghost"
-                href="/https://exporegistration.in/nepalwoodexpo-visitor.aspx"
+                href="https://exporegistration.in/nepalwoodexpo-visitor.aspx"
               >
                 Register to visit, free
               </Link>
@@ -271,7 +271,7 @@ export default async function Home() {
                 <div className="path__actions">
                   <Link
                     className="btn"
-                    href="/https://exporegistration.in/nepalwoodexpo-visitor.aspx"
+                    href="https://exporegistration.in/nepalwoodexpo-visitor.aspx"
                   >
                     Register to visit, free{" "}
                     <Icon name="arrow" className="arrow" />
@@ -447,7 +447,7 @@ export default async function Home() {
             </Link>
             <Link
               className="btn btn--ghost"
-              href="/https://exporegistration.in/nepalwoodexpo-visitor.aspx"
+              href="https://exporegistration.in/nepalwoodexpo-visitor.aspx"
             >
               Register to visit
             </Link>

@@ -194,7 +194,7 @@ export function CtaBand({
   lead = "Stalls for the 12th edition are being allotted now. Tell us what you want to show and the team will come back with availability and options.",
   primary = { href: "/exhibitor-registration", label: "Book a stand" },
   secondary = {
-    href: "/https://exporegistration.in/nepalwoodexpo-visitor.aspx",
+    href: "https://exporegistration.in/nepalwoodexpo-visitor.aspx",
     label: "Register to visit",
   },
   countdown = true,

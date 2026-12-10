@@ -29,7 +29,7 @@ const cols = [
       ["Visitor profile", "/visitor-profile"],
       [
         "Register free",
-        "/https://exporegistration.in/nepalwoodexpo-visitor.aspx",
+        "https://exporegistration.in/nepalwoodexpo-visitor.aspx",
       ],
       ["Plan your visit", "/venue"],
       ["Seminars", "/seminars"],
@@ -157,7 +157,7 @@ export default function Footer() {
         </Link>
         <Link
           className="btn btn--ghost btn--on-dark"
-          href="/https://exporegistration.in/nepalwoodexpo-visitor.aspx"
+          href="https://exporegistration.in/nepalwoodexpo-visitor.aspx"
         >
           Register free
         </Link>

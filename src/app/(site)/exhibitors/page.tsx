@@ -36,17 +36,15 @@ export default async function Exhibitors() {
                   "@type": "ItemList",
                   name: "Exhibitors 2027",
                   numberOfItems: list.length,
-                  itemListElement: list
-                    .slice(0, 100)
-                    .map((e, i) => ({
-                      "@type": "ListItem",
-                      position: i + 1,
-                      item: {
-                        "@type": "Organization",
-                        name: e.company,
-                        ...(e.website ? { url: e.website } : {}),
-                      },
-                    })),
+                  itemListElement: list.slice(0, 100).map((e, i) => ({
+                    "@type": "ListItem",
+                    position: i + 1,
+                    item: {
+                      "@type": "Organization",
+                      name: e.company,
+                      ...(e.website ? { url: e.website } : {}),
+                    },
+                  })),
                 },
               ]
             : []),
@@ -83,7 +81,7 @@ export default async function Exhibitors() {
               <div className="form-done__actions">
                 <Link
                   className="btn"
-                  href="/https://exporegistration.in/nepalwoodexpo-visitor.aspx"
+                  href="https://exporegistration.in/nepalwoodexpo-visitor.aspx"
                 >
                   Register to visit
                   <Icon name="arrow" className="arrow" />

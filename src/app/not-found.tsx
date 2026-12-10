@@ -43,7 +43,7 @@ export default function NotFound() {
               </Link>
               <Link
                 className="btn btn--ghost"
-                href="/https://exporegistration.in/nepalwoodexpo-visitor.aspx"
+                href="https://exporegistration.in/nepalwoodexpo-visitor.aspx"
               >
                 Register to visit
               </Link>

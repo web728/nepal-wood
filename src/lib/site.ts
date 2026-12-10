@@ -253,7 +253,7 @@ export const nav: NavItem[] = [
       },
       {
         label: "Register Free",
-        href: "/https://exporegistration.in/nepalwoodexpo-visitor.aspx",
+        href: "https://exporegistration.in/nepalwoodexpo-visitor.aspx",
         desc: "Register for your visitor entry badge",
       },
     ],

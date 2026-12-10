@@ -51,7 +51,7 @@ export default function Venue() {
         </a>
         <Link
           className="btn btn--ghost"
-          href="/https://exporegistration.in/nepalwoodexpo-visitor.aspx"
+          href="https://exporegistration.in/nepalwoodexpo-visitor.aspx"
         >
           Get your badge
         </Link>
@@ -213,7 +213,7 @@ export default function Venue() {
         }
         lead="Pre-registered visitors go straight to the express entry counter."
         primary={{
-          href: "/https://exporegistration.in/nepalwoodexpo-visitor.aspx",
+          href: "https://exporegistration.in/nepalwoodexpo-visitor.aspx",
           label: "Register free",
         }}
         secondary={{ href: "/faq", label: "Visitor FAQ" }}
