@@ -10,7 +10,7 @@ export const metadata = pageMeta({
   title: "Free Visitor Registration | Nepal Wood International Expo 2027",
   description:
     "Register free for Nepal Wood International Expo 2027, 28–31 January, Bhrikuti Mandap, Kathmandu. Get your QR entry badge instantly and skip the queue.",
-  path: "/visitor-registration",
+  path: "/https://exporegistration.in/nepalwoodexpo-visitor.aspx",
 });
 
 const perks = [
@@ -32,7 +32,12 @@ const perks = [
 ];
 
 export default function VisitorRegistration() {
-  const crumbs = [{ name: "Register to visit", path: "/visitor-registration" }];
+  const crumbs = [
+    {
+      name: "Register to visit",
+      path: "/https://exporegistration.in/nepalwoodexpo-visitor.aspx",
+    },
+  ];
   return (
     <>
       <JsonLd data={graph(breadcrumbNode(crumbs), eventNode())} />
@@ -90,7 +95,6 @@ export default function VisitorRegistration() {
                 </li>
               </ul>
             </div>
-        
           </aside>
         </div>
       </section>

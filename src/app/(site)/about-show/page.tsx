@@ -1,47 +1,47 @@
-import Link from 'next/link';
-import Image from 'next/image';
-import Icon from '@/components/Icon';
-import JsonLd from '@/components/JsonLd';
-import TreeRings from '@/components/TreeRings';
+import Link from "next/link";
+import Image from "next/image";
+import Icon from "@/components/Icon";
+import JsonLd from "@/components/JsonLd";
+import TreeRings from "@/components/TreeRings";
 import {
   PageHero,
   SectionHead,
   StatStrip,
   FeatureGrid,
   CtaBand,
-} from '@/components/blocks';
-import { editions } from '@/lib/content';
-import { event, stats } from '@/lib/site';
-import { pageMeta, graph, breadcrumbNode, eventNode } from '@/lib/seo';
+} from "@/components/blocks";
+import { editions } from "@/lib/content";
+import { event, stats } from "@/lib/site";
+import { pageMeta, graph, breadcrumbNode, eventNode } from "@/lib/seo";
 
-import heroImg from '@/assets/photos/machinery-hall.jpg';
-import sideImg from '@/assets/gallery/expo-34.jpg';
-import './about-show.css';
+import heroImg from "@/assets/photos/machinery-hall.jpg";
+import sideImg from "@/assets/gallery/expo-34.jpg";
+import "./about-show.css";
 
 export const metadata = pageMeta({
-  title: 'About the Expo | Nepal’s Wood & Furniture Trade Show | Nepal Wood',
+  title: "About the Expo | Nepal’s Wood & Furniture Trade Show | Nepal Wood",
   description:
-    'Nepal’s specialised B2B show for plywood, laminates, woodworking machinery, furniture technology and tools. 12th edition: 28–31 Jan 2027, Kathmandu.',
-  path: '/about-show',
+    "Nepal’s specialised B2B show for plywood, laminates, woodworking machinery, furniture technology and tools. 12th edition: 28–31 Jan 2027, Kathmandu.",
+  path: "/about-show",
 });
 
-const crumbs = [{ name: 'About the expo', path: '/about-show' }];
+const crumbs = [{ name: "About the expo", path: "/about-show" }];
 
 const pillars = [
   {
-    icon: 'saw',
-    t: 'Machinery & technology',
-    d: 'Discover CNC routers, edge banders, panel saws, sawmill lines and automation through live demonstrations.',
+    icon: "saw",
+    t: "Machinery & technology",
+    d: "Discover CNC routers, edge banders, panel saws, sawmill lines and automation through live demonstrations.",
   },
   {
-    icon: 'layers',
-    t: 'Materials & supplies',
-    d: 'Explore plywood, MDF, laminates, veneers, timber, adhesives, coatings and hardware from leading suppliers.',
+    icon: "layers",
+    t: "Materials & supplies",
+    d: "Explore plywood, MDF, laminates, veneers, timber, adhesives, coatings and hardware from leading suppliers.",
   },
   {
-    icon: 'handshake',
-    t: 'Trade & networking',
-    d: 'Connect face to face with factory owners, architects, interior designers, dealers and importers.',
+    icon: "handshake",
+    t: "Trade & networking",
+    d: "Connect face to face with factory owners, architects, interior designers, dealers and importers.",
   },
 ];
 
@@ -53,7 +53,11 @@ export default function AboutShow() {
       <PageHero
         seed={14}
         eyebrow={`${event.edition} edition · ${event.datesLabel}`}
-        title={<>Nepal’s wood & furniture <em>industry platform.</em></>}
+        title={
+          <>
+            Nepal’s wood & furniture <em>industry platform.</em>
+          </>
+        }
         lead="Twelve editions connecting machinery makers, material suppliers and buyers across Nepal’s wood industry."
         crumbs={crumbs}
         image={heroImg}
@@ -61,15 +65,23 @@ export default function AboutShow() {
         <Link className="btn btn--copper" href="/exhibitor-registration">
           Book a stand <Icon name="arrow" className="arrow" />
         </Link>
-        <Link className="btn btn--ghost" href="/visitor-registration">
+        <Link
+          className="btn btn--ghost"
+          href="/https://exporegistration.in/nepalwoodexpo-visitor.aspx"
+        >
           Register to visit
         </Link>
       </PageHero>
 
-      <section className="section about-intro" aria-labelledby="about-intro-title">
+      <section
+        className="section about-intro"
+        aria-labelledby="about-intro-title"
+      >
         <div className="container about-intro__grid">
           <div className="about-intro__copy">
-            <p className="eyebrow" data-reveal>Empowering the ecosystem</p>
+            <p className="eyebrow" data-reveal>
+              Empowering the ecosystem
+            </p>
             <h2 id="about-intro-title" className="h-lg" data-reveal>
               From the sawmill to the <em>showroom.</em>
             </h2>
@@ -83,11 +95,11 @@ export default function AboutShow() {
               <p>
                 The 12th edition in 2027 is the first four-day show. It is set
                 to welcome 250+ brands from Nepal and international markets
-                across {stats.areaSqft.toLocaleString('en-US')}+ sq ft at{' '}
+                across {stats.areaSqft.toLocaleString("en-US")}+ sq ft at{" "}
                 {event.venue.full}, Kathmandu. Hometex Nepal runs alongside it.
               </p>
               <p>
-                Jointly organised by{' '}
+                Jointly organised by{" "}
                 <Link href="/about-organizers">
                   Futurex Trade Fair and Events Pvt. Ltd. and Media Space
                   Solutions Pvt. Ltd.
@@ -108,12 +120,19 @@ export default function AboutShow() {
         </div>
       </section>
 
-      <section className="section section--cream about-pillars" aria-labelledby="pillars-title">
+      <section
+        className="section section--cream about-pillars"
+        aria-labelledby="pillars-title"
+      >
         <div className="container">
           <SectionHead
             id="pillars-title"
             eyebrow="Three pillars"
-            title={<>What defines <em>Nepal Wood.</em></>}
+            title={
+              <>
+                What defines <em>Nepal Wood.</em>
+              </>
+            }
           />
           <FeatureGrid items={pillars} />
         </div>
@@ -144,19 +163,21 @@ export default function AboutShow() {
           </div>
 
           <div className="rings__content">
-            <p className="eyebrow" data-reveal>Our journey</p>
+            <p className="eyebrow" data-reveal>
+              Our journey
+            </p>
             <h2 id="rings-title" className="h-xl" data-reveal>
               Twelve editions. <em>Twelve growth rings.</em>
             </h2>
             <p className="rings__intro" data-reveal>
-              From early editions to a major industry gathering, each year
-              marks another step forward. Explore the milestones of Nepal Wood.
+              From early editions to a major industry gathering, each year marks
+              another step forward. Explore the milestones of Nepal Wood.
             </p>
 
             <ol className="timeline">
               {editions.map((edition, index) => (
                 <li
-                  className={`timeline__item${edition.current ? ' is-current' : ''}`}
+                  className={`timeline__item${edition.current ? " is-current" : ""}`}
                   key={`${edition.ed}-${edition.year}`}
                   data-edition={index}
                   data-ed={edition.ed}
@@ -165,7 +186,6 @@ export default function AboutShow() {
                   <span className="timeline__ed">{edition.ed}</span>
                   <div className="timeline__details">
                     <p className="timeline__dates">{edition.dates}</p>
-                   
                   </div>
                 </li>
               ))}
@@ -184,39 +204,40 @@ export default function AboutShow() {
             split
             id="record-title"
             eyebrow="Track record"
-            title={<>Results from <em>recent editions.</em></>}
+            title={
+              <>
+                Results from <em>recent editions.</em>
+              </>
+            }
             lead="Figures from organiser post-show reports, with relevant projections for the 2027 edition."
           />
           <StatStrip
             items={[
               {
                 v: stats.lastEditionVisitors,
-                suffix: '+',
-                label: 'Trade visitors at previous edition',
+                suffix: "+",
+                label: "Trade visitors at previous edition",
               },
               {
                 v: stats.seniorManagementPct,
-                suffix: '%',
-                label: 'Visitors in senior management roles',
+                suffix: "%",
+                label: "Visitors in senior management roles",
               },
               {
                 v: stats.exhibitorSatisfactionPct,
-                suffix: '%',
+                suffix: "%",
                 decimals: 1,
-                label: 'Exhibitors satisfied with the organiser',
+                label: "Exhibitors satisfied with the organiser",
               },
               {
                 v: stats.reconfirmationPct,
-                suffix: '%',
-                label: 'Reconfirmation rate of 11th edition exhibitors',
+                suffix: "%",
+                label: "Reconfirmation rate of 11th edition exhibitors",
               },
             ]}
-         
           />
         </div>
       </section>
-
-    
     </main>
   );
 }
