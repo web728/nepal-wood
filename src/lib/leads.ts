@@ -33,9 +33,8 @@ export async function saveExhibitor(input: ExhibitorInput, meta: LeadMeta) {
 }
 export async function saveVisitor(input: VisitorInput, meta: LeadMeta) {
   const col = (await getDb()).collection(COLLECTIONS.visitors);
-  if (await col.findOne({ email: input.email }, { projection: { _id: 1 } })) {
-    return { existing: true as const, token: null, badgeId: null };
-  }
+  // Each accepted submission is a new lead, even for a previously used email.
+  // Retain private badge fields for compatibility with existing records/admin tools.
   for (let attempt = 0; attempt < 5; attempt++) {
     const doc = { ...input, badgeId: `${event.badgePrefix}-${shortCode(8)}`,
       token: urlToken(), checkedInAt: null, meta, createdAt: new Date(),
@@ -46,12 +45,10 @@ export async function saveVisitor(input: VisitorInput, meta: LeadMeta) {
       return { existing: false as const, badgeId: doc.badgeId, token: doc.token };
     } catch (error) {
       if (!duplicateKey(error)) throw error;
-      if (await col.findOne({ email: input.email }, { projection: { _id: 1 } })) {
-        return { existing: true as const, badgeId: null, token: null };
-      }
+
     }
   }
-  throw new Error('Could not allocate visitor badge');
+  throw new Error('Could not save visitor registration');
 }
 export async function saveEnquiry(input: EnquiryInput, meta: LeadMeta) {
   const col = (await getDb()).collection(COLLECTIONS.enquiries);

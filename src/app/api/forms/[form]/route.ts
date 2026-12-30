@@ -101,11 +101,8 @@ export async function POST(request: NextRequest, ctx: Context) {
         return NextResponse.json({ ok: true }, { headers: responseHeaders });
       }
       case 'visitor': {
-        const saved = await saveVisitor(parsed.data as never, meta);
-        return NextResponse.json(saved.existing
-          ? { ok: true, existing: true }
-          : { ok: true, existing: false, badgeUrl: `/badge/${saved.token}` },
-          { headers: responseHeaders });
+        await saveVisitor(parsed.data as never, meta);
+        return NextResponse.json({ ok: true }, { headers: responseHeaders });
       }
       case 'enquiry': {
         await saveEnquiry(parsed.data as never, meta);

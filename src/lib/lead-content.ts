@@ -55,8 +55,7 @@ export function exhibitorRow(doc: Document): SheetRow {
       doc.ref ? `Reference: ${value(doc.ref)}` : ''].filter(Boolean).join(' | ') };
 }
 export function visitorRow(doc: Document): SheetRow {
-  return { ...baseRow(doc, 'Visitor'), 'Area of Interest': value(doc.businessType),
-    Message: doc.badgeId ? `Badge ID: ${value(doc.badgeId)}` : '' };
+  return { ...baseRow(doc, 'Visitor'), 'Area of Interest': value(doc.businessType), Message: '' };
 }
 export function enquiryRow(doc: Document): SheetRow {
   if (isConclave(doc)) {
@@ -115,7 +114,7 @@ export function adminEmail(collection: LeadCollection, doc: Document): MailConte
     [['Reference', doc.ref], ...details(doc), ['Products and Services', doc.products], ['Preferred Booth Size', doc.boothSize], source], replyTo);
   if (collection === COLLECTIONS.visitors) return createEmail(recipients,
     `New Visitor Registration | ${EVENT}`, 'New visitor registration received',
-    [['Badge ID', doc.badgeId], ...details(doc), ['Business / Category', doc.businessType], source], replyTo);
+    [...details(doc), ['Business / Category', doc.businessType], source], replyTo);
   if (collection === COLLECTIONS.enquiries) {
     if (isConclave(doc)) {
       const kind = doc.registration_type === 'speaker' ? 'Speaker' : 'Attendee';
@@ -135,12 +134,10 @@ export function userEmail(collection: LeadCollection, doc: Document): MailConten
     [['Contact Person', doc.name], ['Company', doc.company], ['Reference', doc.ref],
       ['Preferred Booth Size', doc.boothSize], ['Next Step', 'Our team will review your enquiry and contact you.']]);
   if (collection === COLLECTIONS.visitors) {
-    const badgeUrl = doc.token ? `https://nepalwood.com.np/badge/${encodeURIComponent(String(doc.token))}` : '';
     return createEmail(to, `Visitor Registration Confirmed | ${EVENT}`,
-      'Your visitor registration is confirmed',
-      [['Full Name', doc.name], ['Company', doc.company], ['Badge ID', doc.badgeId],
-        ['Visitor QR Badge', badgeUrl], ['Event Dates', '28–31 January 2027'],
-        ['Venue', 'Bhrikuti Mandap, Kathmandu']]);
+      'Thank you for registering!',
+      [['Full Name', doc.name], ['Company', doc.company], ['Registration Status', 'Confirmed'],
+        ['Event Dates', '28–31 January 2027'], ['Venue', 'Bhrikuti Mandap, Kathmandu']]);
   }
   if (collection === COLLECTIONS.enquiries && isConclave(doc)) {
     const speaker = doc.registration_type === 'speaker';

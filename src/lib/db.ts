@@ -35,11 +35,13 @@ export async function getDb(): Promise<Db> {
   return client.db(process.env.MONGODB_DB || 'nepalwood');
 }
 
-/** Provision once using scripts/create-indexes.ts, not during submissions. */
+/** Provision once using scripts/create-indexes.ts, not during submissions.
+ * Run the one-time email index migration before provisioning.
+ */
 export async function ensureLeadIndexes() {
   const db = await getDb();
   await Promise.all([
-    db.collection(COLLECTIONS.visitors).createIndex({ email: 1 }, { unique: true }),
+    db.collection(COLLECTIONS.visitors).createIndex({ email: 1 }),
     db.collection(COLLECTIONS.visitors).createIndex({ badgeId: 1 }, { unique: true }),
     db.collection(COLLECTIONS.visitors).createIndex({ token: 1 }, { unique: true }),
     db.collection(COLLECTIONS.visitors).createIndex({ createdAt: -1 }),
